@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--
+        Project Title: Personal Portfolio Website
+        Name: Devender
+        roll number:2401010137
+        program:- B.Tech Computer Science
+        Date: 08-Feb-2026
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devender | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header id="home">
+
+        <div class="profile-container">
+            <img src="images/profile.jpg" alt="Devender" class="profile-img">
+            <h1>Devender</h1>
+            <p id="typingText"></p>
+            <button onclick="showAlert()">Welcome</button>
+        </div>
+    </header>
+
+
+
+    <!-- Navigation -->
+    <nav>
+        <button id="darkToggle">🌙</button>
+
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#Technical Skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Me -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I’m Devender, I Really passionate About Software Developer & AI Enthusiast with a strong interest in building modern, user-friendly, and intelligent applications. I enjoy transforming ideas into real-world digital solutions using clean code, creative
+            design, and smart automation. I have hands-on experience in Web Development, Generative AI, Python, and JavaScript, and I love working on innovative projects such as AI assistants, smart web platforms, automation tools, and interactive websites.
+            I’m always eager to learn new technologies and improve my skills through real-world projects. I believe in problem-solving, continuous learning, and impactful development. My goal is to contribute to meaningful projects that create value for
+            people and businesses.
+        </p>
+    </section>
+
+    <!-- Education-->
+    <section id="education">
+        <h2>Education</h2>
+        <p>
+            Bachelor of Technology (B.Tech) Computer Science / AI / Related Field K.R. Mangalam University 📍 Gurugram, India 2024 - 2028
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="Technical Skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>JAVA</li>
+            <li>EXCEL</li>
+            <li>POWERPOINT</li>
+        </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A simple responsive portfolio website.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>AI STUDY ASSISTANT</h3>
+            <p>Built using Python, Generative AI, Gradio Helps students with notes, Q&A, and learning assistance User-friendly and interactive interface</p>
+        </div>
+
+        <div class="project-card">
+            <h3>AI VOICE ASSISTANT</h3>
+            <p>Supports Hindi & English Features speech recognition & text-to-speech Desktop GUI with animations</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Quiz Game</h3>
+            <p>An interactive quiz game using JavaScript.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="confirmation"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Devender | All Rights Reserved</p>
+        <button onclick="scrollToContact()">Go to Contact</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
